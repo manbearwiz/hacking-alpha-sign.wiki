@@ -5,4 +5,4 @@ The document offers up 3 different adapters that can be used to add networking t
 * [Lantronix MSS100 Micro Serial Server](http://www.lantronix.com/wp-content/uploads/pdf/mss1-x.pdf)
 * [Lantronix MSS485 Micro Serial Server](http://www.lantronix.com/wp-content/uploads/pdf/MSS485_IG.pdf)
 
-The issue with these adapters is they have all been discontinued and are generally expensive.
+Unfortunately the Lantronix MMS line has been discontinued and appear to have been replaced with their UDS line. Either way, these servers are still prohibitively expensive.
